@@ -1,0 +1,31 @@
+title,description,img_url,price_per_night,x_coordinate,y_coordinate,rating,reviews
+Cozy Downtown Studio,Charming studio apartment in the heart of downtown with modern amenities.,https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop,85,42.3601,-71.0589,4.8,127
+Modern 2BR Apartment,Beautiful 2-bedroom apartment with hardwood floors and updated kitchen.,https://images.unsplash.com/photo-1555081286-d3fee14d93c9?w=500&h=400&fit=crop,145,42.3502,-71.0589,4.9,89
+Luxury Waterfront Condo,Stunning waterfront condo with panoramic views and rooftop access.,https://images.unsplash.com/photo-1512917774080-9b274b3f592b?w=500&h=400&fit=crop,220,42.3621,-71.0521,4.7,156
+Charming Victorian Townhouse,Historic townhouse with original details and modern updates.,https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=400&fit=crop,175,42.3351,-71.0720,4.6,94
+Sunny Garden Apartment,Bright apartment with private garden access and lots of natural light.,https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=400&fit=crop,110,42.3145,-71.1074,4.5,72
+Sleek Loft Space,Industrial-style loft with exposed beams and open floor plan.,https://images.unsplash.com/photo-1540932239986-310128078ceb?w=500&h=400&fit=crop,160,42.3614,-71.0437,4.8,105
+Beachside Cottage,Lovely beach cottage just steps from the sand.,https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&h=400&fit=crop,195,42.4072,-71.0096,4.9,143
+Historic Brownstone,Elegant brownstone with period features and updated kitchen.,https://images.unsplash.com/photo-1554995207-c18e38f9ccb9?w=500&h=400&fit=crop,200,42.3583,-71.0648,4.7,118
+Compact City Studio,Efficient studio perfect for solo travelers.,https://images.unsplash.com/photo-1488654083212-921519c056dd?w=500&h=400&fit=crop,75,42.3656,-71.0596,4.4,63
+Contemporary Family Home,Spacious modern home ideal for families or groups.,https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&h=400&fit=crop,250,42.3737,-71.1095,4.8,201
+Cozy 1BR Gem,Intimate one-bedroom with hardwood floors and fireplace.,https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=500&h=400&fit=crop,95,42.3601,-71.0589,4.6,84
+Riverside Penthouse,Stunning penthouse with river views and premium finishes.,https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop,280,42.3621,-71.0521,4.9,178
+Bohemian 3BR Loft,Artistic loft space with high ceilings and creative vibes.,https://images.unsplash.com/photo-1555081286-d3fee14d93c9?w=500&h=400&fit=crop,165,42.3502,-71.0589,4.5,91
+Quiet Suburban Home,Peaceful family home with yard in safe neighborhood.,https://images.unsplash.com/photo-1512917774080-9b274b3f592b?w=500&h=400&fit=crop,140,42.2956,-71.1649,4.7,112
+Urban Studio with Gym,Modern studio with in-building fitness amenities.,https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=400&fit=crop,120,42.3601,-71.0589,4.8,76
+Garden View Duplex,Spacious duplex with private garden and patio.,https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=400&fit=crop,185,42.3145,-71.1074,4.6,98
+Luxury 4BR Estate,Premium 4-bedroom with pool and spa facilities.,https://images.unsplash.com/photo-1540932239986-310128078ceb?w=500&h=400&fit=crop,320,42.3351,-71.0720,5.0,234
+Downtown Business Suite,Furnished corporate apartment with high-speed internet.,https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&h=400&fit=crop,130,42.3656,-71.0596,4.7,67
+Artistic Warehouse Loft,Spacious loft in converted warehouse building.,https://images.unsplash.com/photo-1554995207-c18e38f9ccb9?w=500&h=400&fit=crop,175,42.3614,-71.0437,4.8,144
+Eco-Friendly Green Home,Sustainable living with solar panels and smart systems.,https://images.unsplash.com/photo-1488654083212-921519c056dd?w=500&h=400&fit=crop,155,42.3621,-71.0521,4.6,89
+Victorian Studio Charm,Beautiful studio in restored Victorian building.,https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop,100,42.3583,-71.0648,4.5,73
+Modern Minimalist 2BR,Sleek 2-bedroom with minimalist Scandinavian design.,https://images.unsplash.com/photo-1555081286-d3fee14d93c9?w=500&h=400&fit=crop,150,42.3737,-71.1095,4.9,156
+Cozy Nook Studio,Intimate studio perfect for couples or solo travelers.,https://images.unsplash.com/photo-1512917774080-9b274b3f592b?w=500&h=400&fit=crop,90,42.3601,-71.0589,4.7,81
+Grand Historic Manor,Impressive 5-bedroom historic estate with full amenities.,https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=400&fit=crop,350,42.2956,-71.1649,4.8,267
+Intimate Cottage,Charming 2-bedroom cottage with rustic elegance.,https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=400&fit=crop,125,42.3145,-71.1074,4.6,102
+Urban Oasis Penthouse,Rooftop penthouse with urban garden and city views.,https://images.unsplash.com/photo-1540932239986-310128078ceb?w=500&h=400&fit=crop,240,42.3351,-71.0720,4.9,189
+Beachfront Family Resort,Large family-friendly beachfront home with multiple living areas.,https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&h=400&fit=crop,280,42.4072,-71.0096,4.7,198
+Downtown Micro Apartment,Efficiently designed micro apartment in prime location.,https://images.unsplash.com/photo-1554995207-c18e38f9ccb9?w=500&h=400&fit=crop,85,42.3656,-71.0596,4.4,58
+Luxury Harbor View,Premium waterfront home with private dock access.,https://images.unsplash.com/photo-1488654083212-921519c056dd?w=500&h=400&fit=crop,400,42.3621,-71.0521,5.0,312
+Charming Arts District Loft,Colorful loft in vibrant arts neighborhood.,https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop,170,42.3614,-71.0437,4.8,127
